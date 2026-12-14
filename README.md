@@ -1,6 +1,6 @@
 # Clinical Coding Assistant — ICD-10 MVP
 
-A local-first Python prototype for lexical search in the Norwegian ICD-10 diagnosis list, initially aimed at orthopedic workflows. It ranks up to five matching codes and shows which words matched. It does not diagnose, determine the correct code, or replace the national coding guidance.
+A local-first Python prototype for lexical search in the Norwegian ICD-10 diagnosis list, initially aimed at orthopedic workflows. It ranks up to five matching codes and shows which words matched. It does not diagnose, determine the correct code, or replace the national coding guidance. This project is still under development.
 
 ## Safety and data handling
 
